@@ -642,6 +642,21 @@ const NAMES: Record<string, string> = {
   PhilipJohnston: 'Philip Johnston',
   dasungta_zhang: '硅基中年 | dasungta',
   teortaxesTex: 'Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)',
+  // 2026-11-30 accounts (X user expansions, 2026-11-30)
+  SawyerMerritt: 'Sawyer Merritt',
+  JoshDenofNerds: 'Josh',
+  '4xCaliban': 'RAY',
+  brithume: 'Brit Hume',
+  LauraLoomer: 'Laura Loomer',
+  marklevinshow: 'Mark R. Levin',
+  RapidResponse47: 'Rapid Response 47',
+  FoxNews: 'Fox News',
+  lucas_builds: 'Lucas',
+  '0xMovez': 'Movez',
+  AjeboDanny: 'Danny Walter 🧸',
+  _philschmid: 'Philipp Schmid',
+  gdibner: 'Gil Dibner',
+  birdabo: 'sui',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
