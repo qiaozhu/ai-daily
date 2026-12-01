@@ -657,6 +657,16 @@ const NAMES: Record<string, string> = {
   _philschmid: 'Philipp Schmid',
   gdibner: 'Gil Dibner',
   birdabo: 'sui',
+  // 2026-12-01 accounts (X user expansions, 2026-12-01)
+  steph_palazzolo: 'Stephanie Palazzolo',
+  andyburnham: 'Andy Burnham',
+  archiexzzz: 'Archie Sengupta',
+  aitoolboxnews: 'AI Toolbox',
+  yb2698: 'younes',
+  EinsteinBTC1: 'Einstein 👑',
+  ml_angelopoulos: 'Anastasios Nikolas Angelopoulos',
+  willwang_xx: 'Comi',
+  KOF97AI: 'Nathan AI Lab ｜ AI Agent 实战',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
