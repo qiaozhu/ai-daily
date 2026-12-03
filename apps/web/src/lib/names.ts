@@ -674,6 +674,14 @@ const NAMES: Record<string, string> = {
   IterIntellectus: 'vittorio',
   CAIS: 'Center for AI Safety',
   poezhao0605: 'Poe Zhao',
+  // 2026-12-03 accounts (X user expansions, 2026-12-03)
+  ChanduThota: 'Chandu Thota',
+  SenSanders: 'Sen. Bernie Sanders',
+  build: 'Grok Build',
+  ValerioCapraro: 'Valerio Capraro',
+  WeihaoTan64: 'Weihao Tan',
+  garrytan: 'Garry Tan',
+  saffronhuang: 'Saffron Huang',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
