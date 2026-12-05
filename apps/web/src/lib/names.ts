@@ -691,6 +691,14 @@ const NAMES: Record<string, string> = {
   YxzRainy: '兴雨',
   max_spero_: 'Max Spero',
   tuhinone: 'Tuhin Srivastava',
+  // 2026-12-05 accounts (X user expansions, 2026-12-05)
+  chlovelyn: '曹板神',
+  Sam_McCandlish: 'Sam McCandlish',
+  rachelmetz: 'Rachel Metz',
+  bfl_ai: 'Black Forest Labs',
+  ighose: 'Irina Ghose',
+  IndianTechGuide: 'Indian Tech & Infra',
+  chandrarsrikant: 'Chandra R. Srikanth',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
