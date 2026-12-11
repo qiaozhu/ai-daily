@@ -741,6 +741,14 @@ const NAMES: Record<string, string> = {
   PollTracker2024: 'Politics & Poll Tracker',
   SmokeAwayyy: 'Smoke-away',
   niubi: 'Bill Bishop',
+  // 2026-12-11 accounts (X user expansions, 2026-12-11)
+  PopBase: 'Pop Base',
+  '60Minutes': '60 Minutes',
+  bcherny: 'Boris Cherny',
+  ahuja_karan: 'karan ahuja',
+  PolitlcsGlobal: 'Politics Global',
+  Meta_Engineers: 'Engineering at Meta',
+  Yuan8028: '袁袁',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
