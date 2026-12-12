@@ -749,6 +749,19 @@ const NAMES: Record<string, string> = {
   PolitlcsGlobal: 'Politics Global',
   Meta_Engineers: 'Engineering at Meta',
   Yuan8028: '袁袁',
+  // 2026-12-12 accounts (X user expansions, 2026-12-12)
+  APompliano: 'Anthony Pompliano 🌪',
+  ctnzr: 'Bryan Catanzaro',
+  Super_Nius: 'Super Niu',
+  macropaperr: 'The Macro Paper',
+  JimVandeHei: 'Jim VandeHei',
+  jcenters: 'Josh Centers',
+  GavinNewsom: 'Gavin Newsom',
+  CAgovernor: 'Governor Gavin Newsom',
+  GovPressOffice: 'Governor Newsom Press Office',
+  Liszt639: 'Liszt',
+  matthew_d_green: 'Matthew Green',
+  ChrisPeikert: 'Chris Peikert',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
