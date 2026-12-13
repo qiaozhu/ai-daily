@@ -762,6 +762,19 @@ const NAMES: Record<string, string> = {
   Liszt639: 'Liszt',
   matthew_d_green: 'Matthew Green',
   ChrisPeikert: 'Chris Peikert',
+  // 2026-12-13 accounts (X user expansions, 2026-12-13)
+  pitdesi: 'Sheel Mohnot',
+  danintheory: 'Dan Roberts',
+  Phoenixyin13: 'Phoenix Yin',
+  mayfer: 'murat 🍥',
+  johnschulman2: 'John Schulman',
+  Grady_Booch: 'Grady Booch',
+  yabaleftonline: 'YabaLeftOnline',
+  ChinaNow24: 'China Now',
+  XHNews: 'China Xinhua News',
+  As9kg: '嗨皮',
+  deedydas: 'Deedy',
+  Aleph__Alpha: 'Aleph Alpha',
 };
 
 export const displayName = (p: Pick<SourcePost, 'handle' | 'name'>): string => p.name || NAMES[p.handle] || p.handle;
